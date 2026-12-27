@@ -14,17 +14,17 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-12-21",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-28",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月28日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 14876,
+    "records": 14865,
     "files": 48,
-    "with_coordinates": 14660
+    "with_coordinates": 14649
   },
   "labels": {
     "ledger_id": "台帳ID",
@@ -60,51 +60,51 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 14876,
-    "managed_id": 14876,
-    "category_code": 14876,
-    "category_name": 14876,
-    "url": 14876,
-    "name": 14876,
-    "name_kana": 14719,
-    "quantity": 14876,
-    "types": 14876,
-    "period": 14876,
-    "year_text": 14875,
-    "western_year": 14686,
-    "structure": 14875,
+    "ledger_id": 14865,
+    "managed_id": 14865,
+    "category_code": 14865,
+    "category_name": 14865,
+    "url": 14865,
+    "name": 14865,
+    "name_kana": 14708,
+    "quantity": 14865,
+    "types": 14865,
+    "period": 14865,
+    "year_text": 14864,
+    "western_year": 14675,
+    "structure": 14864,
     "notes": 1,
-    "designation_kind": 14876,
-    "designation_number": 14745,
-    "registration_round": 14873,
-    "designated_date": 14873,
-    "announced_date": 14431,
-    "criteria": 14876,
-    "prefecture": 14874,
-    "address": 14866,
-    "latitude": 14660,
-    "longitude": 14660,
+    "designation_kind": 14865,
+    "designation_number": 14734,
+    "registration_round": 14862,
+    "designated_date": 14862,
+    "announced_date": 14420,
+    "criteria": 14865,
+    "prefecture": 14863,
+    "address": 14855,
+    "latitude": 14649,
+    "longitude": 14649,
     "storage_facility": 1,
-    "owner": 7738,
+    "owner": 7733,
     "owner_type": 3670,
     "custodian": 17,
-    "description": 14876,
-    "has_attachment": 14876,
-    "has_photo": 14876
+    "description": 14865,
+    "has_attachment": 14865,
+    "has_photo": 14865
   },
   "facets": {
     "types": {
-      "建築物": 11810,
-      "住宅": 6690,
-      "その他工作物": 2343,
+      "建築物": 11801,
+      "住宅": 6686,
+      "その他工作物": 2341,
       "宗教": 2257,
-      "産業3次": 1832,
-      "産業2次": 1509,
+      "産業3次": 1827,
+      "産業2次": 1508,
       "土木構造物": 716,
       "交通": 557,
       "文化福祉": 526,
       "学校": 463,
-      "生活関連": 332,
+      "生活関連": 331,
       "官公庁舎": 252,
       "治山治水": 225,
       "産業1次": 140,
@@ -112,20 +112,20 @@
       "その他工作": 7
     },
     "period": {
-      "明治": 4646,
-      "昭和前": 3788,
-      "大正": 2967,
+      "明治": 4642,
+      "昭和前": 3785,
+      "大正": 2964,
       "江戸": 2679,
-      "昭和中": 703,
+      "昭和中": 702,
       "昭和後": 93
     },
     "prefecture": {
-      "大阪府": 904,
-      "兵庫県": 835,
+      "大阪府": 903,
+      "兵庫県": 831,
       "京都府": 701,
       "長野県": 669,
       "新潟県": 582,
-      "愛知県": 576,
+      "愛知県": 575,
       "滋賀県": 511,
       "東京都": 487,
       "香川県": 449,
@@ -133,13 +133,13 @@
       "岡山県": 379,
       "奈良県": 366,
       "群馬県": 362,
-      "神奈川県": 350,
+      "神奈川県": 349,
       "三重県": 331,
       "千葉県": 326,
       "広島県": 321,
       "静岡県": 321,
       "茨城県": 310,
-      "高知県": 296,
+      "高知県": 295,
       "岐阜県": 288,
       "石川県": 284,
       "栃木県": 271,
@@ -157,7 +157,7 @@
       "島根県": 213,
       "山梨県": 193,
       "愛媛県": 193,
-      "富山県": 164,
+      "富山県": 161,
       "北海道": 160,
       "山口県": 146,
       "長崎県": 140,
@@ -169,8 +169,8 @@
       "沖縄県": 91
     },
     "criteria": {
-      "国土の歴史的景観に寄与しているもの": 10046,
-      "造形の規範となっているもの": 4071,
+      "国土の歴史的景観に寄与しているもの": 10040,
+      "造形の規範となっているもの": 4066,
       "再現することが容易でないもの": 759
     },
     "owner_type": {
@@ -187,7 +187,7 @@
       "ＮＰＯ法人": 13
     },
     "designation_kind": {
-      "登録": 14876
+      "登録": 14865
     }
   },
   "files": [
@@ -273,7 +273,7 @@
       "path": "data/14_kanagawa.jsonl",
       "area_code": "14",
       "area_name": "神奈川県",
-      "records": 350
+      "records": 349
     },
     {
       "path": "data/15_niigata.jsonl",
@@ -285,7 +285,7 @@
       "path": "data/16_toyama.jsonl",
       "area_code": "16",
       "area_name": "富山県",
-      "records": 164
+      "records": 161
     },
     {
       "path": "data/17_ishikawa.jsonl",
@@ -327,7 +327,7 @@
       "path": "data/23_aichi.jsonl",
       "area_code": "23",
       "area_name": "愛知県",
-      "records": 576
+      "records": 575
     },
     {
       "path": "data/24_mie.jsonl",
@@ -351,13 +351,13 @@
       "path": "data/27_osaka.jsonl",
       "area_code": "27",
       "area_name": "大阪府",
-      "records": 904
+      "records": 903
     },
     {
       "path": "data/28_hyogo.jsonl",
       "area_code": "28",
       "area_name": "兵庫県",
-      "records": 835
+      "records": 831
     },
     {
       "path": "data/29_nara.jsonl",
@@ -423,7 +423,7 @@
       "path": "data/39_kochi.jsonl",
       "area_code": "39",
       "area_name": "高知県",
-      "records": 296
+      "records": 295
     },
     {
       "path": "data/40_fukuoka.jsonl",
